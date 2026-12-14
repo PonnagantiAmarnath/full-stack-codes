@@ -1,0 +1,856 @@
+FULL STACK DEVELOPMENT
+22AIE457
+LAB-2 (9-12-26)
+Name: Ponnaganti Amarnath
+Rollno: AV.SC.U4AIE24049
+Date: 10-12-26
+LAB-2
+1a. Write an HTML program to explain the working of lists. Note: It should have an ordered list, an unordered list, nested lists, an ordered list inside an unordered list, and definition (description) lists.
+Code:
+<!DOCTYPE html>
+<head>
+    <title>Working of HTML Lists</title>
+</head>
+<body>
+    <h1>HTML Task on working of list </h1>
+    <section>
+        <h2>1. Ordered list</h2>
+        <p> Used when sequence matters and usually represented as numbered list(default) </p>
+        <p> Example of programming languages </p>
+        <ol>
+            <li>C</li>
+            <li>C++</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>C#</li>
+        </ol>
+    </section>
+    <section>
+        <h2>2. UnOrdered list</h2>
+        <p> Used when sequence  doesn't matters and usually represented as bullet points (default) </p>
+        <p> Example of programming languages </p>
+        <ul>
+            <li>C</li>
+            <li>C++</li>
+            <li>java</li>
+            <li>python</li>
+            <li>C#</li>
+        </ul>
+    </section>
+    <section>
+        <h2>3. ordered list inside an
+unordered list</h2>
+        <p>List placed in another list </p>
+        <ul>
+            <li>
+            <ol>
+            <li>C</li>
+            <li>C++</li>
+            <li>java</li>
+            <li>python</li>
+            <li>C#</li>
+            </ol>
+            </li>
+            <li>
+            <ol>
+            <li>Mango</li>
+            <li>Banana</li>
+            <li>Apple</li>
+            <li>Grapes</li>
+            </ol>
+           </li>
+        </ul>
+    </section>
+    <section>
+        <h2>4. Nested List</h2>
+        <p>List placed in another list(unordered inside UnOrdered) </p>
+        <ul>
+            <li>
+            <ul>
+            <li>C</li>
+            <li>C++</li>
+            <li>java</li>
+            <li>python</li>
+            <li>C#</li>
+            </ul>
+            </li>
+            <li>
+            <ul>
+            <li>Mango</li>
+            <li>Banana</li>
+            <li>Apple</li>
+            <li>Grapes</li>
+            </ul>
+           </li>
+        </ul>
+    </section>
+    <section>
+        <h2>5. Description/Definition List</h2>
+        <p>Used to display terms and  their descriptions</p>
+        <dl>
+            <dt>HTML</dt>
+            <dd> Defines the structure of a web page.</dd>
+            <dt>CSS</dt>
+            <dd> Controls the visual layout and styling.</dd>
+            <dt>JavaScript</dt>
+            <dd>A programming language that adds interactivity to web pages.</dd>
+        </dl>
+    </section>
+</body>
+Output:
+1b. Write an HTML program to explain the working of hyperlinks using the tag and its href and target attributes.
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hyperlinks in HTML</title>
+</head>
+<body>
+    <h1> Hyperlinks</h1>
+    <h3>1. Open link in the same tab</h3>
+    <a href="https://www.google.com" target="_self">
+        Visit Google
+    </a>
+    <h3>2. Open link in a new tab</h3>
+    <a href="https://www.wikipedia.org" target="_blank">
+        Visit Wikipedia
+    </a>
+    <h3>3. Open link in the parent frame</h3>
+    <a href="https://www.github.com" target="_parent">
+        Visit GitHub
+    </a>
+    <h3>4. Open link in the full browser window</h3>
+    <a href="https://www.w3schools.com" target="_top">
+        Visit W3Schools
+    </a>
+</body>
+</html>
+Output:
+1c. Create an HTML document that has your image and your friend’s image with a specific height and width. When an image is clicked, it should navigate to the respective profile (create each profile page separately using HTML).
+Code:
+Index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Hyperlinks</title>
+</head>
+<body>
+    <h1>Our Profiles</h1>
+    <p>Click on an image to view  profile.</p>
+    <h2>My Profile</h2>
+    <a href="myprofile.html">
+        <img src="C:\Users\Harth\Downloads\my profile.avif" height="200" width="200"
+             alt="My Photo">
+    </a>
+    <h2>My Friend's Profile</h2>
+    <a href="friendprofile.html">
+        <img src="C:\Users\Harth\Downloads\my frd profile.avif" height="200" width="200"
+             alt="Friend's Photo">
+    </a>
+</body>
+</html>
+Output:
+Myprofile.html 
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+</head>
+<body>
+    <h1>My Profile</h1>
+    <img src="C:\Users\Harth\Downloads\my profile.avif " height="200" width="200"
+         alt="My Photo">
+    <p><b>Name:</b> Ponnaganti Amarnath</p>
+    <p><b>Course:</b> B.Tech CSE</p>
+    <p><b>Hobbies:</b> Coding and Reading</p>
+    <a href="index.html">Back to Home</a>
+</body>
+</html>
+Output:
+Friendprofile.html
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Friend's Profile</title>
+</head>
+<body>
+    <h1>My Friend's Profile</h1>
+    <img src="C:\Users\Harth\Downloads\my frd profile.avif " height="200" width="200"
+         alt="Friend's Photo">
+    <p><b>Name:</b> Friend Name</p>
+    <p><b>Course:</b> B.Tech CSE</p>
+    <p><b>Hobbies:</b> Music and Drawing</p>
+    <a href="index.html">Back to Home</a>
+</body>
+</html>
+Output:
+1d. Rather than placing large images on a page, the preferred technique is to use thumbnails by setting the height and width attributes to about 100 × 100 pixels. Each thumbnail is also a link to the full-sized version of the image. Write an HTML program to create an image gallery using this technique.
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+</head>
+<body>
+    <h1>Image Gallery</h1>
+    <p>Click on any thumbnail to view the full-sized image.</p>
+    <a href="https://picsum.photos/id/10/800/800" target="_blank">
+        <img src="https://picsum.photos/id/10/100/100"
+             height="100" width="100" alt="Image 1">
+    </a>
+    <a href="https://picsum.photos/id/20/800/800" target="_blank">
+        <img src="https://picsum.photos/id/20/100/100"
+             height="100" width="100" alt="Image 2">
+    </a>
+    <a href="https://picsum.photos/id/30/800/800" target="_blank">
+        <img src="https://picsum.photos/id/30/100/100"
+             height="100" width="100" alt="Image 3">
+    </a>
+    <a href="https://picsum.photos/id/40/800/800" target="_blank">
+        <img src="https://picsum.photos/id/40/100/100"
+             height="100" width="100" alt="Image 4">
+    </a>
+</body>
+</html>
+Output:
+2a. Write an HTML program to explain the working of tables. Use the tags and attributes
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Tables</title>
+</head>
+<body>
+    <h1>Student Marks Table</h1>
+    <table border="1">
+        <tr>
+            <th rowspan="2">Name</th>
+            <th colspan="3">Subjects</th>
+            <th rowspan="2">Total</th>
+        </tr>
+        <tr>
+            <th>Maths</th>
+            <th>Science</th>
+            <th>English</th>
+        </tr>
+        <tr>
+            <td>Amarnath</td>
+            <td>95</td>
+            <td>90</td>
+            <td>92</td>
+            <td>277</td>
+        </tr>
+        <tr>
+            <td>Harthik</td>
+            <td>85</td>
+            <td>88</td>
+            <td>90</td>
+            <td>263</td>
+        </tr>
+        <tr>
+            <td>Lohith</td>
+            <td>90</td>
+            <td>92</td>
+            <td>88</td>
+            <td>270</td>
+        </tr>
+        <tr>
+            <td colspan="4">Grand Total</td>
+            <td>810</td>
+        </tr>
+    </table>
+</body>
+</html>
+Output:
+2b. Write an HTML program to explain the working of tables by preparing a timetable. Note: Use the tag to set the table caption, and also use cellspacing, cellpadding, border, rowspan, colspan, etc.
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Timetable</title>
+</head>
+<body>
+    <table border="1" cellspacing="0" cellpadding="10">
+        <caption><b>College Timetable</b></caption>
+        <tr>
+            <th>Day</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 1:00</th>
+            <th>1:00 - 2:00</th>
+            <th>2:00 - 3:00</th>
+        </tr>
+        <tr>
+            <th>Monday</th>
+            <td>Maths</td>
+            <td>Java</td>
+            <td>DBMS</td>
+            <td rowspan="5" align="center">Lunch Break</td>
+            <td colspan="2" align="center">Java Lab</td>
+        </tr>
+        <tr>
+            <th>Tuesday</th>
+            <td>DBMS</td>
+            <td>Maths</td>
+            <td>Networks</td>
+            <td>Java</td>
+            <td>English</td>
+        </tr>
+        <tr>
+            <th>Wednesday</th>
+            <td>Java</td>
+            <td>Networks</td>
+            <td>Maths</td>
+            <td colspan="2" align="center">DBMS Lab</td>
+        </tr>
+        <tr>
+            <th>Thursday</th>
+            <td>English</td>
+            <td>DBMS</td>
+            <td>Java</td>
+            <td>Maths</td>
+            <td>Networks</td>
+        </tr>
+        <tr>
+            <th>Friday</th>
+            <td>Networks</td>
+            <td>Java</td>
+            <td>DBMS</td>
+            <td colspan="2" align="center">Networks Lab</td>
+        </tr>
+        <tr>
+            <th>Saturday</th>
+            <td colspan="6" align="center">Holiday</td>
+        </tr>
+    </table>
+</body>
+</html>
+Output:
+2c. Write an HTML program to explain the working of forms by designing a registration form. Note: Include a text field, password field, number field, date of birth field, checkboxes, radio buttons, list boxes using and , a , and two buttons (submit and reset). Use tables to provide a better view.
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <table border="1" cellspacing="0" cellpadding="10">
+            <tr>
+                <td>Full Name:</td>
+                <td><input type="text" name="fullname" required></td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" name="password" required></td>
+            </tr>
+            <tr>
+                <td>Age:</td>
+                <td><input type="number" name="age" min="1" max="100"></td>
+            </tr>
+            <tr>
+                <td>Date of Birth:</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Other"> Other
+                </td>
+            </tr>
+            <tr>
+                <td>Hobbies:</td>
+                <td>
+                    <input type="checkbox" name="hobbies" value="Reading"> Reading
+                    <input type="checkbox" name="hobbies" value="Music"> Music
+                    <input type="checkbox" name="hobbies" value="Sports"> Sports
+                </td>
+            </tr>
+            <tr>
+                <td>Course:</td>
+                <td>
+                    <select name="course">
+                        <option value="">Select Course</option>
+                        <option value="CSE">CSE</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                        <option value="Mechanical">Mechanical</option>
+                        <option value="Civil">Civil</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Address:</td>
+                <td>
+                    <textarea name="address" rows="4" cols="30"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
+Output:
+2d. Write an HTML program to explain the working of frames, such that the page is divided into 3 parts, either horizontally or vertically. Note: First frame: image; second frame: paragraph; third frame: hyperlink. Use the noresize attribute so that the frames are fixed.
+Code:
+Index.html
+<!DOCTYPE HTML >
+<html>
+<head>
+    <title>HTML Frames</title>
+</head>
+<frameset cols="33%,34%,33%">
+    <frame src="image.html" noresize>
+    <frame src="paragraph.html" noresize>
+    <frame src="hyperlink.html" noresize>
+</frameset>
+</html>
+Image.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Frame</title>
+</head>
+<body>
+    <h2>Image Frame</h2>
+    <img src="https://picsum.photos/id/10/200/200"
+         height="200" width="200" alt="Nature Image">
+</body>
+</html>
+Hyperlink.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hyperlink Frame</title>
+</head>
+<body>
+    <h2>Hyperlink Frame</h2>
+    <a href="https://www.google.com" target="_blank">
+        Visit Google
+    </a>
+</body>
+</html>
+Paragraph.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paragraph Frame</title>
+</head>
+<body>
+    <h2>Paragraph Frame</h2>
+    <p>
+        HTML stands for HyperText Markup Language.
+        It is used to create and structure webpages.
+        Frames allow a browser window to be divided
+        into multiple sections, where each section
+        displays a separate HTML document.
+    </p>
+</body>
+</html>
+Output:
+3a. Write an HTML program that makes use of the <article>, <aside>, <figure>,
+<figcaption>, <footer>, <header>, <main>, <nav>, <section>, <div> and <span> tags.
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Semantic HTML Tags</title>
+</head>
+<body>
+    <header>
+        <h1>Technology </h1>
+        <p>Explore the world of technology</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#articles">Articles</a> |
+        <a href="#about">About</a>
+    </nav>
+    <hr>
+    <main id="home">
+        <section id="articles">
+            <h2>Latest Articles</h2>
+            <article>
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Artificial Intelligence is a technology
+                    that enables machines to perform tasks
+                    that normally require human intelligence.
+                </p>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=300"
+                         height="200" width="300" alt="Artificial Intelligence">
+                    <figcaption>Fig 1: Artificial Intelligence</figcaption>
+                </figure>
+                <p>
+                    AI is used in
+                    <span style="color: blue;">Healthcare</span>,
+                    Education and Robotics.
+                </p>
+            </article>
+            <aside>
+                <h3>Related Information</h3>
+                <p>Machine Learning is a subset of AI.</p>
+            </aside>
+      </section>
+        <div id="about" style="background-color: lightgray;">
+            <h2>About Us</h2>
+            <p>We provide information about emerging technologies.</p>
+        </div>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Technology Blog. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+Output:
+3b. Write an HTML program to embed audio and video into an HTML web page.
+Code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Audio and Video in HTML</title>
+</head>
+<body>
+    <h1>Multimedia in HTML</h1>
+    <h2>Audio Player</h2>
+    <audio controls>
+        <source src="https://www.w3schools.com/html/horse.mp3"
+                type="audio/mpeg">
+        Your browser does not support the audio tag.
+    </audio>
+    <h2>Video Player</h2>
+    <video width="400" height="300" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+                type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</body>
+</html>
+Output:
+4-1. Build a Complete Webpage Layout (Structure + Semantics + Media + Links)
+Create a full HTML5 webpage for a Travel Blog Article that includes:
+• A proper doctype, <html>, <head> and <body>.
+• Semantic sections: <header>, <nav>, <main>, <article>, <aside>, <footer>.
+• A navigation bar with 3 working links.
+• An article section with:– A heading and paragraph text.– An image with alt text.– A video or audio player using <video> or <audio>.
+• An aside box showing “related posts” using a list.
+• A footer showing © year, a contact email, and a link that opens in a new tab.
+• Basic accessibility features (alt, title, landmarks).
+Code:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Travel Diaries</title>
+</head>
+<body>
+    <header id="home">
+        <h1>Travel Diaries</h1>
+        <p>Explore the world, one destination at a time!</p>
+    </header>
+    <nav aria-label="Main Navigation">
+        <a href="#home" title="Go to Home">Home</a> |
+        <a href="#article" title="Read Travel Article">Articles</a> |
+        <a href="#contact" title="Contact Us">Contact</a>
+    </nav>
+    <hr>
+    <main>
+        <section id="article">
+            <h2>Travel Experiences</h2>
+            <article>
+                <h3>Exploring the Beauty of Kerala</h3>
+                <p>
+                    Kerala, popularly known as God's Own Country,
+                    is famous for its beautiful landscapes,
+                    peaceful backwaters, green hills and rich culture.
+                    It is an ideal destination for nature lovers.
+                </p>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600"
+                         width="400" height="250"
+                         alt="Scenic landscape of Kerala"
+                         title="Beautiful Kerala">
+                    <figcaption>Fig 1: Natural Beauty of Kerala</figcaption>
+                </figure>
+                <h3>Enjoy a Nature Video</h3>
+                <video width="400" height="250" controls
+                       title="Sample Nature Video">
+                    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                            type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>
+                    Kerala offers memorable experiences through
+                    its natural beauty, traditional food and
+                    welcoming culture.
+                </p>
+            </article>
+        </section>
+        <aside style="border: 1px solid gray; padding: 10px;"
+               aria-labelledby="related-heading">
+            <h3 id="related-heading">Related Posts</h3>
+            <ul>
+                <li>Exploring the Beaches of Goa</li>
+                <li>A Journey Through the Himalayas</li>
+                <li>Discovering the Heritage of Rajasthan</li>
+            </ul>
+        </aside>
+    </main>
+    <hr>
+    <footer id="contact">
+        <p>&copy; 2026 Travel Diaries. All rights reserved.</p>
+        <p>
+            Contact:
+            <a href="mailto:contact@example.com">
+                contact@example.com
+            </a>
+        </p>
+        <p>
+            <a href="https://www.keralatourism.org/"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="Visit Kerala Tourism in a new tab">
+                Visit Kerala Tourism (opens in a new tab)
+            </a>
+        </p>
+    </footer>
+</body>
+</html>
+Output:
+4-2. Create a Functional User Registration Form (Forms + Input Types + Validation +
+Accessibility)
+Write the HTML code for a User Registration Form with:
+• Inputs for name, email, password, confirm password, date of birth, gender (radio), skills
+(checkboxes) and country (select).
+• A profile photo upload using <input type="file">.
+• Client-side HTML validation:– Email must be in a valid format.– Password must have at least 6 characters.– Required fields marked with required.
+• A submit button and a reset button.
+• <fieldset> and <legend> for grouping.
+• Accessibility attributes such as <label> with for, and aria-required
+Code:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>User Registration Form</title>
+</head>
+<body>
+    <h1>User Registration Form</h1>
+    <form method="post" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name"
+                   required aria-required="true">
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+                   required aria-required="true">
+            <br><br>
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"
+                   required aria-required="true">
+            <br><br>
+            <fieldset>
+                <legend>Gender</legend>
+                <input type="radio" id="male" name="gender"
+                       value="Male" required aria-required="true">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender"
+                       value="Female" required aria-required="true">
+                <label for="female">Female</label>
+                <input type="radio" id="other" name="gender"
+                       value="Other" required aria-required="true">
+                <label for="other">Other</label>
+            </fieldset>
+            <br>
+            <label for="country">Country:</label>
+            <select id="country" name="country"
+                    required aria-required="true">
+                <option value="">Select Country</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+                <option value="Japan">Japan</option>
+                <option value="Australia">Australia</option>
+            </select>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Account Information</legend>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   minlength="6" required aria-required="true"
+                   title="Password must contain at least 6 characters">
+            <br><br>
+            <label for="confirm">Confirm Password:</label>
+            <input type="password" id="confirm" name="confirm"
+                   minlength="6" required aria-required="true">
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Skills</legend>
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label>
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label>
+            <input type="checkbox" id="java" name="skills" value="Java">
+            <label for="java">Java</label>
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python">Python</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Profile Photo</legend>
+            <label for="photo">Upload Profile Photo:</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+        </fieldset>
+        <br>
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
+Output:
+4-3. Create a Product List Page (Table + List + Embedding + Internal Navigation)
+Create an HTML Product Catalog Page containing:
+• A top table that lists 3 products with the columns Image, Product Name, Price and Buy Link.
+• Each “Buy” link should jump to a section lower on the same page using internal anchors
+(href="#product1" linking to id="product1").
+• Below the table, separate product detail sections using headings, images and description lists
+(<dl>) for specifications.
+• An embedded Google Map (using an <iframe>) showing the store location.
+• A back-to-top link using href="#top"
+Code:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Catalog</title>
+</head>
+<body>
+    <h1 id="top">Electronics Product Catalog</h1>
+    <p>Explore our products and their specifications.</p>
+    <table border="1" cellspacing="0" cellpadding="10">
+        <caption><b>Available Products</b></caption>
+        <tr>
+            <th>Image</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Buy Link</th>
+        </tr>
+        <tr>
+            <td>
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+                     width="100" height="100" alt="Laptop">
+            </td>
+            <td>Laptop</td>
+            <td>₹55,000</td>
+            <td><a href="#product1">Buy</a></td>
+        </tr>
+        <tr>
+            <td>
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
+                     width="100" height="100" alt="Smartphone">
+            </td>
+            <td>Smartphone</td>
+            <td>₹25,000</td>
+            <td><a href="#product2">Buy</a></td>
+        </tr>
+        <tr>
+            <td>
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+                     width="100" height="100" alt="Headphones">
+            </td>
+            <td>Headphones</td>
+            <td>₹3,000</td>
+            <td><a href="#product3">Buy</a></td>
+        </tr>
+    </table>
+    <hr>
+    <h2>Product Details</h2>
+    <section id="product1">
+        <h3>1. Laptop</h3>
+        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+             width="250" height="200" alt="Laptop">
+        <dl>
+            <dt><b>Processor</b></dt>
+            <dd>Intel Core i5</dd>
+            <dt><b>RAM</b></dt>
+            <dd>16 GB</dd>
+            <dt><b>Storage</b></dt>
+            <dd>512 GB SSD</dd>
+            <dt><b>Price</b></dt>
+            <dd>₹55,000</dd>
+        </dl>
+        <a href="#top">Back to Top</a>
+    </section>
+    <hr>
+    <section id="product2">
+        <h3>2. Smartphone</h3>
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
+             width="250" height="200" alt="Smartphone">
+        <dl>
+            <dt><b>Display</b></dt>
+            <dd>6.5-inch AMOLED</dd>
+            <dt><b>RAM</b></dt>
+            <dd>8 GB</dd>
+            <dt><b>Storage</b></dt>
+            <dd>128 GB</dd>
+            <dt><b>Battery</b></dt>
+            <dd>5000 mAh</dd>
+            <dt><b>Price</b></dt>
+            <dd>₹25,000</dd>
+        </dl>
+        <a href="#top">Back to Top</a>
+    </section>
+    <hr>
+    <section id="product3">
+        <h3>3. Headphones</h3>
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+             width="250" height="200" alt="Headphones">
+        <dl>
+            <dt><b>Connectivity</b></dt>
+            <dd>Bluetooth 5.3</dd>
+            <dt><b>Battery Life</b></dt>
+            <dd>30 Hours</dd>
+            <dt><b>Feature</b></dt>
+            <dd>Noise Cancellation</dd>
+            <dt><b>Price</b></dt>
+            <dd>₹3,000</dd>
+        </dl>
+        <a href="#top">Back to Top</a>
+    </section>
+    <hr>
+    <section>
+        <h2>Store Location</h2>
+        <p>Guntur, Andhra Pradesh, India</p>
+        <iframe
+            src="https://maps.google.com/maps?q=Guntur,Andhra%20Pradesh,India&output=embed"
+            width="500"
+            height="300"
+            style="border:0;"
+            title="Store Location"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </section>
+    <br>
+    <a href="#top">Back to Top</a>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Electronics Store. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+Output:
