@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Selectors Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      line-height: 1.6;
+    }
+    p {
+      color: rgb(50, 47, 79);
+    }
+    p::first-letter {
+      font-size: 1.6em;
+      font-weight: bold;
+      color: crimson;
+    }
+    #highlight-box {
+      background-color: #f0f4ff;
+      border-left: 5px solid royalblue;
+      padding: 15px 20px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+    .priority-item {
+      color: darkgreen;
+      font-weight: bold;
+    }
+    ul li:nth-child(even) {
+      background-color: #e6eef8;
+    }
+    a[href*="http"] {
+      color: teal;
+      text-decoration: none;
+      border-bottom: 1px dashed teal;
+    }
+    a[href*="http"]:hover {
+      color: white;
+      background-color: teal;
+      padding: 2px 5px;
+    }
+    h2::before {
+      content: "★ ";
+      color: rgb(218, 32, 72);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Selectors Demonstration</h1>
+
+  <p>This first paragraph demonstrates the element selector for color and the ::first-letter pseudo-element.</p>
+  <p>Every paragraph on this page automatically receives the same text color and enlarged drop-cap first letter.</p>
+
+  <div id="highlight-box">
+    <h2>Featured Section</h2>
+    <p>This container is styled using the #highlight-box ID selector, and its heading has a star added via ::before.</p>
+  </div>
+
+  <h2>Task List</h2>
+  <ul>
+    <li class="priority-item">Item 1: Complete HTML structure (class selector)</li>
+    <li>Item 2: Apply element and ID styles (even row background)</li>
+    <li class="priority-item">Item 3: Add attribute and pseudo selectors (class selector)</li>
+    <li>Item 4: Test hover state in browser (even row background)</li>
+  </ul>
+
+  <h2>Useful Links</h2>
+  <p>
+    External link (matched by <code>a[href*="http"]</code>): 
+    <a href="https://mozilla.org" target="_blank">MDN Web Docs</a>
+  </p>
+  <p>
+    Local anchor link (not matched by <code>a[href*="http"]</code>): 
+    <a href="#highlight-box">Jump to Featured Section</a>
+  </p>
+
+</body>
+</html>
